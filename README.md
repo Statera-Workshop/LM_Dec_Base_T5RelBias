@@ -1,10 +1,3 @@
-<!-- PAI-SG-LINKS:BEGIN -->
-## Project Links
-
-- [Project Portal](https://statera-workshop.github.io/#repo-lm_dec_base_t5relbias)
-- [Statera Workshop Portal](https://statera-workshop.github.io/)
-<!-- PAI-SG-LINKS:END -->
-
 # LM_Dec_Base_T5RelBias
 
 T5RelBias - Base family, decoder-only byte-level language model, standardised in the Statera Working Group Language Model library.
@@ -31,6 +24,9 @@ All models share one protocol: 256-byte vocabulary, dim 512, 6 layers, 8 heads x
 - Causality check: pass (largest change of earlier outputs 0.0e+00)
 - Overfit check (4 x 256 bytes): 5.720 -> 0.001 nats, pass
 - LM-02 enwik8 (200M tokens): valid 1.447 / test 1.429 bits per byte
+- LM-02 enwik8 (200M tokens, seed 2): valid 1.432 / test 1.412 bits per byte
+- LM-02 enwik8 (200M tokens, seed 3): valid 1.438 / test 1.417 bits per byte
+- LM-02 enwik8 (1B tokens): valid 1.354 / test 1.346 bits per byte
 - Peak GPU memory at length 2048 (batch 1): train 2955 MB, inference 2230 MB
 - Peak GPU memory at length 8192 (batch 1): train OOM, inference OOM
 - LM-05 recall `lm05v3`: 4 pairs @ 512: 0.24 (keys removed 0.26); 4 pairs @ 2048: 0.22 (keys removed 0.25); 16 pairs @ 512: 0.06 (keys removed 0.06); 16 pairs @ 2048: 0.06 (keys removed 0.07)
